@@ -1,0 +1,21 @@
+export const PLANET_SETTINGS = {
+  sunRadius: 5,
+  earthRadius: 1,
+  earthDistance: 10,
+  moonRadius: 0.5,
+  moonDistance: 2,
+  newPlanetRadius: 1.5,
+  newPlanetDistance: 22,
+  ringGap: 3,
+  ringTubeRadius: 0.15,
+  ringTiltDegrees: 30,
+  speeds: {
+    solarSystem: 1,
+    sun: 1,
+    earthOrbit: 1,
+    earth: 1,
+    moon: 1,
+    newPlanetOrbit: 0.4,
+    newPlanet: 1,
+  },
+} as const;
